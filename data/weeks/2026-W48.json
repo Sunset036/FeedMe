@@ -1,0 +1,66 @@
+{
+  "week": "2026-W48",
+  "generated_at": "2026-11-23T17:03:49.575843",
+  "articles": [
+    {
+      "title": "Nvidia reinstates Jensen Huang as CEO",
+      "link": "https://www.france24.com/en/video/20261123-nvidia-reinstates-jensen-huang-as-ceo",
+      "source": "France24",
+      "category": "economie",
+      "why_selected": "Cet article illustre l'impact des décisions de direction sur le marché boursier et la perception des entreprises technologiques.",
+      "questions": [
+        "Quels sont les facteurs qui ont conduit à la réintégration de Jensen Huang chez Nvidia ?",
+        "Comment la décision de réinstaurer un dirigeant controversé peut-elle influencer la confiance des investisseurs ?",
+        "Quelles sont les implications de cette situation pour l'avenir de Nvidia et son rôle dans l'industrie technologique ?",
+        "Comment les affaires personnelles des dirigeants peuvent-elles affecter la réputation et la performance d'une entreprise ?"
+      ],
+      "id": "584101e9e0b9",
+      "reading_time": "1 min"
+    },
+    {
+      "title": "Capita shares plunge 70% as boss quits after civil service pensions failure",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1qqw3kjxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "economie",
+      "why_selected": "Cet article met en lumière les conséquences d'une mauvaise gestion dans une entreprise publique et son impact sur les employés.",
+      "questions": [
+        "Quelles sont les causes profondes des problèmes de paiement des pensions chez Capita ?",
+        "Comment la chute des actions de Capita pourrait-elle affecter la confiance du public dans les entreprises de services publics ?",
+        "Quelles leçons les autres entreprises peuvent-elles tirer de cette situation pour éviter des crises similaires ?",
+        "Quel rôle les dirigeants d'entreprise devraient-ils jouer dans la gestion des attentes des employés et des parties prenantes ?"
+      ],
+      "id": "f4cec2f3772e",
+      "reading_time": "1 min"
+    },
+    {
+      "title": "Gas prices in Europe surge as forecast cold snap feeds supply shortage fears",
+      "link": "https://www.theguardian.com/business/2026/nov/23/gas-prices-in-europe-surge-as-forecast-cold-snap-feeds-supply-shortage-fears",
+      "source": "Guardian Business",
+      "category": "economie",
+      "why_selected": "Cet article aborde les enjeux de la sécurité énergétique en Europe, particulièrement dans un contexte de crise climatique.",
+      "questions": [
+        "Quels sont les facteurs qui contribuent à la hausse des prix du gaz en Europe ?",
+        "Comment les fluctuations des prix de l'énergie peuvent-elles affecter l'économie européenne dans son ensemble ?",
+        "Quelles stratégies les pays européens pourraient-ils adopter pour assurer leur sécurité énergétique face aux pénuries ?",
+        "Comment la transition vers des énergies renouvelables pourrait-elle atténuer les impacts des crises de l'énergie à l'avenir ?"
+      ],
+      "id": "8aaddc88ad60",
+      "reading_time": "1 min"
+    },
+    {
+      "title": "Plant-based lunches could cut Australia’s emissions by 15m tonnes, new research shows",
+      "link": "https://www.theguardian.com/environment/2026/nov/23/plant-based-lunches-could-cut-australia-emissions-by-15m-tonnes-new-research-shows",
+      "source": "Guardian Environment",
+      "category": "ecologie",
+      "why_selected": "Cet article souligne l'importance des choix alimentaires dans la lutte contre le changement climatique et leur impact potentiel sur les émissions de gaz à effet de serre.",
+      "questions": [
+        "Quels sont les principaux obstacles à l'adoption de régimes alimentaires à base de plantes en Australie ?",
+        "Comment les politiques gouvernementales pourraient-elles encourager des choix alimentaires plus durables ?",
+        "Quelles seraient les conséquences économiques d'une transition vers des repas végétaux à l'échelle nationale ?",
+        "Comment la sensibilisation à l'impact environnemental de l'alimentation peut-elle changer les comportements des consommateurs ?"
+      ],
+      "id": "ae44589441ac",
+      "reading_time": "1 min"
+    }
+  ]
+}
