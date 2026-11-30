@@ -1,0 +1,66 @@
+{
+  "week": "2026-W49",
+  "generated_at": "2026-11-30T18:00:46.316974",
+  "articles": [
+    {
+      "title": "Chancellor to write to households advising them to fix energy bill tariffs",
+      "link": "https://www.theguardian.com/money/2026/nov/30/chancellor-fix-energy-bills-price-cap-great-britain",
+      "source": "Guardian Business",
+      "category": "economie",
+      "why_selected": "Cet article aborde l'augmentation imminente des factures d'énergie, un sujet crucial pour la gestion économique des ménages.",
+      "questions": [
+        "Quelles sont les implications économiques pour les ménages face à l'augmentation des factures d'énergie ?",
+        "Comment les conseils du chancelier pourraient-ils influencer le comportement des consommateurs ?",
+        "Quels sont les enjeux politiques derrière la gestion des tarifs énergétiques en période de crise ?",
+        "En quoi la fixation des tarifs pourrait-elle affecter le marché de l'énergie à long terme ?"
+      ],
+      "id": "0cc6c006a829",
+      "reading_time": "1 min"
+    },
+    {
+      "title": "Vistry shares plunge as housebuilder seeks £500m cash injection",
+      "link": "https://www.theguardian.com/business/2026/nov/30/vistry-shares-housebuilder-cash-injection-ftse-250-loss",
+      "source": "Guardian Business",
+      "category": "economie",
+      "why_selected": "L'effondrement des actions de Vistry met en lumière les défis du secteur de la construction au Royaume-Uni, essentiel pour l'économie.",
+      "questions": [
+        "Quelles sont les causes de la chute des actions de Vistry et comment cela reflète-t-il la santé du marché immobilier ?",
+        "Quels pourraient être les impacts à long terme sur l'accès au logement si les grandes entreprises de construction continuent de rencontrer des difficultés ?",
+        "Comment la demande de logements abordables influence-t-elle les décisions des investisseurs dans le secteur de la construction ?",
+        "Quelles mesures pourraient être prises par le gouvernement pour stabiliser le marché de la construction en période de crise ?"
+      ],
+      "id": "29f643d7bb06",
+      "reading_time": "1 min"
+    },
+    {
+      "title": "DWP hack was enabled by AI, Andy Burnham tells MPs",
+      "link": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
+      "source": "Guardian Tech",
+      "category": "tech",
+      "why_selected": "Cet article soulève des préoccupations sur la sécurité des systèmes gouvernementaux face à l'IA, un enjeu majeur dans le débat technologique actuel.",
+      "questions": [
+        "Quelles sont les implications de l'utilisation de l'IA dans les cyberattaques pour la sécurité nationale ?",
+        "Comment le gouvernement peut-il renforcer la sécurité de ses systèmes face à des menaces technologiques croissantes ?",
+        "En quoi la transparence sur les failles de sécurité pourrait-elle influencer la confiance du public dans les institutions gouvernementales ?",
+        "Quels rôles les entreprises technologiques devraient-elles jouer pour prévenir de telles attaques à l'avenir ?"
+      ],
+      "id": "ba951a781fb1",
+      "reading_time": "1 min"
+    },
+    {
+      "title": "Trump family’s crypto venture under pressure after main token loses over half its value",
+      "link": "https://www.theguardian.com/us-news/2026/nov/30/trump-family-crypto-venture-token-value",
+      "source": "Guardian Business",
+      "category": "economie",
+      "why_selected": "Cet article illustre les risques associés aux investissements en cryptomonnaies, un sujet d'actualité dans le monde financier.",
+      "questions": [
+        "Quelles sont les raisons de la chute de la valeur du token de World Liberty Financial et comment cela affecte-t-il la réputation de la famille Trump ?",
+        "Quels sont les risques et les bénéfices potentiels des investissements en cryptomonnaies pour les investisseurs individuels ?",
+        "Comment la volatilité des cryptomonnaies influence-t-elle la réglementation financière aux États-Unis ?",
+        "En quoi la situation de la famille Trump dans le secteur des cryptomonnaies pourrait-elle affecter la perception publique de ce type d'investissement ?"
+      ],
+      "id": "857489b2ea80",
+      "reading_time": "1 min"
+    }
+  ]
+}
