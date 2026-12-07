@@ -1,0 +1,66 @@
+{
+  "week": "2026-W50",
+  "generated_at": "2026-12-07T18:06:54.302527",
+  "articles": [
+    {
+      "title": "UK Treasury to scrap paper shares held by 1m investors",
+      "link": "https://www.theguardian.com/business/2026/dec/07/uk-treasury-scrap-paper-shares-investors-certificates-markets",
+      "source": "Guardian Business",
+      "category": "economie",
+      "why_selected": "Cet article illustre une évolution majeure dans la modernisation des marchés financiers au Royaume-Uni, affectant un million d'investisseurs.",
+      "questions": [
+        "Quelles sont les implications de la suppression des certificats d'actions pour les investisseurs individuels et pour le marché boursier en général ?",
+        "Comment cette transition vers des systèmes numériques pourrait-elle influencer la transparence et la sécurité des transactions financières ?",
+        "Quels défis pourraient rencontrer les investisseurs qui ne sont pas familiers avec les technologies numériques dans ce nouveau cadre ?",
+        "En quoi cette décision pourrait-elle refléter des tendances plus larges dans la numérisation des services financiers à l'échelle mondiale ?"
+      ],
+      "id": "7d702909eb0d",
+      "reading_time": "1 min"
+    },
+    {
+      "title": "Gloom deepens in German car industry as orders slump",
+      "link": "https://www.theguardian.com/business/2026/dec/07/german-car-industry-orders-slump-mercedes-35-hour-week",
+      "source": "Guardian Business",
+      "category": "economie",
+      "why_selected": "Cet article met en lumière la crise actuelle de l'industrie automobile allemande, un secteur clé de l'économie européenne.",
+      "questions": [
+        "Quelles sont les causes sous-jacentes de la chute des commandes dans l'industrie automobile allemande ?",
+        "Comment cette crise pourrait-elle affecter l'emploi et la stabilité économique en Allemagne ?",
+        "Quels changements stratégiques les entreprises automobiles devraient-elles envisager pour s'adapter à cette situation ?",
+        "En quoi cette situation pourrait-elle influencer la transition vers des véhicules électriques et durables ?"
+      ],
+      "id": "4e0f505ec7e0",
+      "reading_time": "1 min"
+    },
+    {
+      "title": "Crisis-hit grid operator Neso issues new power supply alert across Great Britain",
+      "link": "https://www.theguardian.com/business/2026/dec/07/grid-operator-neso-issues-new-power-supply-alert-great-britain",
+      "source": "Guardian Business",
+      "category": "economie",
+      "why_selected": "Cet article souligne les défis auxquels sont confrontés les opérateurs de réseau électrique au Royaume-Uni, un enjeu crucial pour la sécurité énergétique.",
+      "questions": [
+        "Quelles sont les conséquences potentielles d'une crise de l'approvisionnement énergétique sur l'économie britannique ?",
+        "Comment la gestion des réseaux électriques peut-elle être améliorée pour éviter de telles crises à l'avenir ?",
+        "Quels rôles peuvent jouer les énergies renouvelables dans la stabilisation de l'approvisionnement énergétique ?",
+        "Comment la confiance du public dans les opérateurs de réseau peut-elle être restaurée après une série d'alertes ?"
+      ],
+      "id": "a64757d199d3",
+      "reading_time": "1 min"
+    },
+    {
+      "title": "Top US retailers abandon commitments to reduce plastic and toxic chemical use",
+      "link": "https://www.theguardian.com/us-news/2026/dec/04/retailers-abandon-commitments-plastic-toxic-chemical-use",
+      "source": "Guardian Environment",
+      "category": "ecologie",
+      "why_selected": "Cet article aborde la régression des engagements environnementaux des détaillants américains, un sujet crucial dans le contexte de la durabilité.",
+      "questions": [
+        "Quelles sont les raisons qui poussent les détaillants à abandonner leurs engagements en matière de réduction des plastiques et des produits chimiques toxiques ?",
+        "Comment cette tendance pourrait-elle affecter la perception des consommateurs envers ces marques ?",
+        "Quels pourraient être les impacts environnementaux à long terme de cette décision sur la santé publique et l'écosystème ?",
+        "Comment les gouvernements et les organisations non gouvernementales peuvent-ils inciter les entreprises à respecter leurs engagements environnementaux ?"
+      ],
+      "id": "f8ac0c8d6ee7",
+      "reading_time": "1 min"
+    }
+  ]
+}
