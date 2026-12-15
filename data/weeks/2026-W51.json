@@ -1,0 +1,66 @@
+{
+  "week": "2026-W51",
+  "generated_at": "2026-12-15T00:09:10.884848",
+  "articles": [
+    {
+      "title": "Half of UK’s restaurants and pubs cut or freeze Christmas menu prices to tempt customers",
+      "link": "https://www.theguardian.com/business/2026/dec/14/half-of-uk-restaurants-and-pubs-cut-or-freeze-christmas-menu-prices-to-tempt-customers",
+      "source": "Guardian Business",
+      "category": "economie",
+      "why_selected": "Cet article met en lumière les stratégies des entreprises face à la crise économique, un enjeu crucial pour le secteur de la restauration au Royaume-Uni.",
+      "questions": [
+        "Quelles sont les raisons derrière la décision des restaurants et pubs de réduire ou de geler leurs prix ?",
+        "Comment cette stratégie pourrait-elle influencer la perception des consommateurs sur la valeur des repas pendant la période des fêtes ?",
+        "Quels pourraient être les impacts à long terme sur la rentabilité des établissements qui adoptent ces mesures ?",
+        "Comment la situation économique actuelle affecte-t-elle le comportement des consommateurs dans d'autres secteurs ?"
+      ],
+      "id": "cf12755eb139",
+      "reading_time": "1 min"
+    },
+    {
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "economie",
+      "why_selected": "Cet article illustre les changements majeurs dans l'industrie énergétique et les implications de la transition vers des sources d'énergie plus durables.",
+      "questions": [
+        "Quelles sont les raisons qui poussent BP à se retirer du secteur pétrolier en mer du Nord ?",
+        "Comment cette décision pourrait-elle influencer le marché de l'énergie au Royaume-Uni et au-delà ?",
+        "Quels sont les enjeux environnementaux associés à la production pétrolière en mer du Nord ?",
+        "Comment les autres entreprises du secteur réagiront-elles à cette tendance de désinvestissement dans les énergies fossiles ?"
+      ],
+      "id": "f67669cc6c1f",
+      "reading_time": "1 min"
+    },
+    {
+      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+      "link": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector",
+      "source": "Guardian Business",
+      "category": "economie",
+      "why_selected": "Cet article souligne l'importance de la cybersécurité dans le secteur énergétique et les tensions géopolitiques qui en découlent.",
+      "questions": [
+        "Quelles sont les implications d'une cyber-attaque sur les infrastructures énergétiques d'un pays ?",
+        "Comment les gouvernements peuvent-ils renforcer leur cybersécurité face à des menaces croissantes ?",
+        "Quels pourraient être les impacts économiques d'une telle attaque sur le marché de l'énergie ?",
+        "Comment la perception publique des menaces cybernétiques évolue-t-elle dans le contexte des tensions internationales ?"
+      ],
+      "id": "8f5d4950fef1",
+      "reading_time": "1 min"
+    },
+    {
+      "title": "Microsoft outages cancel flights in India and disrupt range of services in Europe",
+      "link": "https://www.theguardian.com/technology/2026/dec/14/microsoft-outages-cancel-india-flights-disrupt-europe-services",
+      "source": "Guardian Business",
+      "category": "tech",
+      "why_selected": "Cet article met en avant la dépendance croissante des entreprises et des infrastructures critiques aux services technologiques, soulignant les risques associés.",
+      "questions": [
+        "Quelles sont les conséquences d'une panne de service informatique sur les opérations d'une entreprise ?",
+        "Comment les entreprises peuvent-elles se préparer à des interruptions de service imprévues ?",
+        "Quel rôle joue la technologie dans la gestion des crises dans des secteurs critiques comme l'aviation ?",
+        "Comment les utilisateurs perçoivent-ils la fiabilité des grandes entreprises technologiques après de tels incidents ?"
+      ],
+      "id": "7554700aec44",
+      "reading_time": "1 min"
+    }
+  ]
+}
