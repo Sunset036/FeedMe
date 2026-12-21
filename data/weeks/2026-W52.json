@@ -1,0 +1,66 @@
+{
+  "week": "2026-W52",
+  "generated_at": "2026-12-21T13:58:05.938772",
+  "articles": [
+    {
+      "title": "Markets shrug off US export control legislation on chip sales to China – business live",
+      "link": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+      "source": "Guardian Business",
+      "category": "economie",
+      "why_selected": "Cet article met en lumière les impacts des législations américaines sur les marchés et les relations commerciales internationales, un sujet crucial dans le contexte économique actuel.",
+      "questions": [
+        "Quelles pourraient être les conséquences à long terme de ces contrôles d'exportation sur l'industrie technologique américaine?",
+        "Comment les entreprises chinoises pourraient-elles réagir face à ces restrictions sur les ventes de puces?",
+        "Quels sont les enjeux géopolitiques liés à la domination technologique entre les États-Unis et la Chine?",
+        "En quoi ces législations pourraient-elles influencer les investissements étrangers en Chine?"
+      ],
+      "id": "ff9d4add22d6",
+      "reading_time": "1 min"
+    },
+    {
+      "title": "Plans for overhaul of UK corporate reporting put savers at risk, campaigners warn",
+      "link": "https://www.theguardian.com/business/2026/dec/21/uk-corporate-reporting-rules-changes-letter-campaign-groups-experts",
+      "source": "Guardian Business",
+      "category": "economie",
+      "why_selected": "Cet article aborde les modifications potentielles des règles de reporting des entreprises au Royaume-Uni, soulevant des préoccupations sur la transparence et la protection des investisseurs.",
+      "questions": [
+        "Quels sont les risques pour les épargnants si les exigences de reporting des entreprises sont assouplies?",
+        "Comment la transparence financière influence-t-elle la confiance des investisseurs dans le marché britannique?",
+        "Quelles alternatives pourraient être mises en place pour protéger les épargnants en cas de dilution des règles de reporting?",
+        "Quels impacts ces changements pourraient-ils avoir sur la réputation du Royaume-Uni en tant que destination d'investissement?"
+      ],
+      "id": "0f5f16f39796",
+      "reading_time": "1 min"
+    },
+    {
+      "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+      "link": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+      "source": "Guardian Business",
+      "category": "economie",
+      "why_selected": "Cet article souligne les enjeux de la cybersécurité dans les entreprises de transport, un secteur vital pour l'économie et la confiance des consommateurs.",
+      "questions": [
+        "Quelles mesures devraient être mises en place pour renforcer la cybersécurité dans le secteur des transports?",
+        "Comment les entreprises peuvent-elles mieux communiquer avec les clients après une violation de données?",
+        "Quels sont les impacts économiques d'une cyberattaque sur une entreprise de transport comme Eurostar?",
+        "En quoi la protection des données personnelles est-elle essentielle pour maintenir la confiance des consommateurs?"
+      ],
+      "id": "f404c3345e91",
+      "reading_time": "1 min"
+    },
+    {
+      "title": "How ‘first of a kind’ UK factory is leading the way on flexible semiconductors",
+      "link": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables",
+      "source": "Guardian Business",
+      "category": "economie",
+      "why_selected": "Cet article met en avant une innovation technologique clé dans le domaine des semi-conducteurs, essentielle pour l'avenir des technologies portables et de l'électronique.",
+      "questions": [
+        "Quels sont les avantages des semi-conducteurs flexibles par rapport aux technologies traditionnelles?",
+        "Comment cette innovation pourrait-elle transformer les industries de la mode et de la technologie portable?",
+        "Quelles implications économiques peuvent découler de la montée en puissance de cette nouvelle technologie?",
+        "Comment le Royaume-Uni peut-il se positionner comme un leader dans le secteur des semi-conducteurs à l'échelle mondiale?"
+      ],
+      "id": "bf514c7dbea1",
+      "reading_time": "1 min"
+    }
+  ]
+}
