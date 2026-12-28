@@ -1,0 +1,66 @@
+{
+  "week": "2026-W53",
+  "generated_at": "2026-12-28T15:20:12.427604",
+  "articles": [
+    {
+      "title": "Steel industry calls on UK government for £2.5bn promised investment",
+      "link": "https://www.theguardian.com/business/2026/dec/28/steel-industry-government-promised-investment",
+      "source": "Guardian Business",
+      "category": "economie",
+      "why_selected": "Cet article met en lumière les défis de l'industrie de l'acier au Royaume-Uni et l'importance des investissements gouvernementaux pour la décarbonisation et la compétitivité.",
+      "questions": [
+        "Quels sont les impacts potentiels d'un investissement de £2.5 milliards sur l'industrie de l'acier britannique ?",
+        "Comment la décarbonisation de l'industrie de l'acier pourrait-elle influencer les objectifs climatiques du Royaume-Uni ?",
+        "Quelles pourraient être les conséquences économiques d'un retard dans la mise en œuvre de cet investissement ?",
+        "En quoi cet appel à l'investissement reflète-t-il les tensions entre les besoins industriels et les priorités politiques ?"
+      ],
+      "id": "f3b9d5792f72",
+      "reading_time": "1 min"
+    },
+    {
+      "title": "Bayer to resume scheme giving UK patients early access to cancer drugs",
+      "link": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+      "source": "Guardian Business",
+      "category": "economie",
+      "why_selected": "Cet article aborde l'accès précoce aux médicaments innovants, soulignant l'importance de la politique fiscale dans le secteur de la santé.",
+      "questions": [
+        "Comment la suppression de la TVA sur les traitements innovants pourrait-elle affecter l'accès aux soins de santé au Royaume-Uni ?",
+        "Quels sont les enjeux éthiques liés à l'accès précoce aux médicaments pour les patients ?",
+        "En quoi cette initiative pourrait-elle influencer l'investissement des entreprises pharmaceutiques au Royaume-Uni ?",
+        "Quelles sont les implications pour les patients si des médicaments sont disponibles avant leur approbation complète ?"
+      ],
+      "id": "e02f7edfcab4",
+      "reading_time": "1 min"
+    },
+    {
+      "title": "London has had biggest exodus of residents among big global capitals, says OECD",
+      "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+      "source": "Guardian Business",
+      "category": "economie",
+      "why_selected": "Cet article met en évidence les tendances démographiques à Londres, ce qui a des implications économiques et sociales significatives.",
+      "questions": [
+        "Quelles sont les principales raisons qui poussent les résidents à quitter Londres ?",
+        "Comment cette exode pourrait-il affecter l'économie locale et nationale du Royaume-Uni ?",
+        "Quelles politiques pourraient être mises en place pour attirer à nouveau les résidents à Londres ?",
+        "En quoi cette tendance démographique pourrait-elle influencer les services publics et l'infrastructure de la ville ?"
+      ],
+      "id": "b88fc564c399",
+      "reading_time": "1 min"
+    },
+    {
+      "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+      "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+      "source": "Guardian World",
+      "category": "politique",
+      "why_selected": "Cet article aborde les relations économiques post-coloniales, soulevant des questions sur la justice sociale et économique dans le monde moderne.",
+      "questions": [
+        "Comment les relations économiques actuelles entre les anciens pays colonisateurs et les anciennes colonies perpétuent-elles des inégalités ?",
+        "Quelles sont les conséquences de ce système de dette internationale sur le développement des pays en développement ?",
+        "En quoi la reconnaissance de ces dynamiques historiques pourrait-elle influencer les politiques économiques contemporaines ?",
+        "Quels rôles les pays développés devraient-ils jouer pour rectifier les injustices héritées du colonialisme ?"
+      ],
+      "id": "b0cf3e59fee7",
+      "reading_time": "1 min"
+    }
+  ]
+}
